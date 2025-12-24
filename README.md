@@ -1,0 +1,1 @@
+Eine Kurzfassung über mich.
